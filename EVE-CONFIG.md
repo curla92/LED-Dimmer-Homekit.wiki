@@ -14,7 +14,7 @@
 
 *Show device name;*
 
-**Daikin Type:**
+**Device Type:**
 - *0/ESP8266;*
 - *1/MAGICHOME(ZJ-WFMN-C V1.1);*
 
